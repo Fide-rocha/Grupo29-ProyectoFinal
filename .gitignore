@@ -1,0 +1,9 @@
+# Librerias externas (descargar ojdbc11.jar de oracle.com)
+lib/
+
+# Archivos compilados de Java
+*.class
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store

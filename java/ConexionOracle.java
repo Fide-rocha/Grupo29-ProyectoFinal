@@ -13,9 +13,9 @@ import java.sql.SQLException;
 public class ConexionOracle {
 
     // Parametros de conexion (ajustar segun el ambiente local)
-    private static final String URL  = "jdbc:oracle:thin:@localhost:1521:XE";
+    private static final String URL  = "jdbc:oracle:thin:@localhost:1521/XEPDB1";
     private static final String USER = "SISCORE";
-    private static final String PASS = "siscore2026";
+    private static final String PASS = "Admin123";
 
     private static Connection conexion = null;
 
